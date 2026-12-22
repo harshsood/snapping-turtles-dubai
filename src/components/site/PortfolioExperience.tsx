@@ -42,6 +42,9 @@ import booth2 from "@/assets/booth-2.jpeg";
 import booth3 from "@/assets/booth-3.jpeg";
 import boothDesign01 from "@/assets/BOOTHDESIGN01.jpg";
 import boothDesign02 from "@/assets/BOOTH-DESIGNING-02.jpg";
+import boothDesignModel from "@/assets/BOOTH DESIGN MODEL.png";
+import boothDesignModel2 from "@/assets/BOOTH DESIGN MODEL 2.png";
+import boothVideo from "@/assets/Booth.mp4";
 import foogAugustFinal from "@/assets/FoogAugustFinal.mp4";
 import foggIntensio from "@/assets/Fogg.jpeg";
 import foggIntensioPurple from "@/assets/Fogg-2.jpeg";
@@ -536,6 +539,24 @@ export const PORTFOLIO_CATEGORIES: PortfolioCategory[] = [
         aspect: "aspect-[4/5]",
         alt: "Booth design concept 2",
         src: boothDesign02,
+      },
+      {
+        kind: "image",
+        aspect: "aspect-[4/5]",
+        alt: "Booth design model",
+        src: boothDesignModel,
+      },
+      {
+        kind: "image",
+        aspect: "aspect-[4/5]",
+        alt: "Booth design model 2",
+        src: boothDesignModel2,
+      },
+      {
+        kind: "video",
+        aspect: "aspect-video",
+        alt: "Booth design video",
+        src: boothVideo,
       },
       {
         kind: "video",
