@@ -74,6 +74,16 @@ import sunscreamAnherb from "@/assets/Sunscream-Anherb-Cc2-final.mp4";
 import scentialFinal from "@/assets/Scential-Final-1.mp4";
 import jimmyCocktail from "@/assets/Jimmy's-Cocktail-Spec-Ad-Cinematic-Product-Commercial.mp4";
 import bongchieFinal from "@/assets/Bongchie-Final-21-August.mp4";
+import ayurVideo1 from "@/assets/Ayur Video 1.mp4";
+import ayurVideo2 from "@/assets/Ayur Video 2.mp4";
+import ayurVideo3 from "@/assets/Ayur Video 3.mp4";
+import ayurVideo4 from "@/assets/Ayur Video 4.mp4";
+import ayurVideo5 from "@/assets/Ayur Video 5.mp4";
+import ayurVideo6 from "@/assets/Ayur Video 6.mp4";
+import ayurVideo7 from "@/assets/Ayur Video 7.mp4";
+import ayurVideo8 from "@/assets/Ayur Video 8.mp4";
+import ayurVideo9 from "@/assets/Ayur Video 9.mp4";
+import ayurVideo10 from "@/assets/Ayur Video 10.mp4";
 
 import { MagneticLink, SectionHeading } from "@/components/site/ui";
 
@@ -610,17 +620,62 @@ export const PORTFOLIO_CATEGORIES: PortfolioCategory[] = [
       {
         kind: "video",
         aspect: "aspect-video",
-        alt: "Event production film",
-      },
-      {
-        kind: "image",
-        aspect: "aspect-[4/5]",
-        alt: "Live event production",
+        alt: "Ayur event production video 1",
+        src: ayurVideo1,
       },
       {
         kind: "video",
-        aspect: "aspect-[9/16]",
-        alt: "Behind-the-scenes event production video",
+        aspect: "aspect-video",
+        alt: "Ayur event production video 2",
+        src: ayurVideo2,
+      },
+      {
+        kind: "video",
+        aspect: "aspect-video",
+        alt: "Ayur event production video 3",
+        src: ayurVideo3,
+      },
+      {
+        kind: "video",
+        aspect: "aspect-video",
+        alt: "Ayur event production video 4",
+        src: ayurVideo4,
+      },
+      {
+        kind: "video",
+        aspect: "aspect-video",
+        alt: "Ayur event production video 5",
+        src: ayurVideo5,
+      },
+      {
+        kind: "video",
+        aspect: "aspect-video",
+        alt: "Ayur event production video 6",
+        src: ayurVideo6,
+      },
+      {
+        kind: "video",
+        aspect: "aspect-video",
+        alt: "Ayur event production video 7",
+        src: ayurVideo7,
+      },
+      {
+        kind: "video",
+        aspect: "aspect-video",
+        alt: "Ayur event production video 8",
+        src: ayurVideo8,
+      },
+      {
+        kind: "video",
+        aspect: "aspect-video",
+        alt: "Ayur event production video 9",
+        src: ayurVideo9,
+      },
+      {
+        kind: "video",
+        aspect: "aspect-video",
+        alt: "Ayur event production video 10",
+        src: ayurVideo10,
       },
     ],
   },
